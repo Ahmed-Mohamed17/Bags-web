@@ -1,0 +1,749 @@
+/* General Body & Container Styling */
+/* ------------------------------------------- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef2f5; /* خلفية سوداء */
+    display: flex; /* Flexbox for full page layout */
+    flex-direction: column; /* Arrange content vertically */
+    align-items: center; /* Center content horizontally */
+    min-height: 100vh; /* Ensure body covers full viewport height */
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+    direction: rtl; /* Set text direction to Right-to-Left for Arabic */
+    text-align: right; /* Align text to the right for Arabic */
+    color: #f0f0f0; /* لون نص افتراضي فاتح */
+    overflow-x: hidden; /* Prevent horizontal scroll on smaller screens */
+}
+
+.container {
+    width: 100%;
+    max-width: 935px; /* Max width for Instagram-like layout */
+    padding: 0 20px; /* Horizontal padding for responsiveness */
+    box-sizing: border-box;
+    margin: 0 auto; /* هذا هو التغيير الرئيسي: لوسطنة المحتوى */
+}
+
+/* Header Styling */
+/* ------------------------------------------- */
+.instagram-header {
+    background-color: #1a1a1a; /* لون رأس الصفحة (داكن) */
+    border-bottom: 1px solid #363636; /* حدود فاصلة داكنة */
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000; /* Ensure header stays on top */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4); /* ظل أكثر بروزاً */
+}
+
+.instagram-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left, .header-right {
+    display: flex;
+    align-items: center;
+}
+
+.back-arrow {
+    margin-left: 15px; /* Adjust margin for RTL */
+    font-size: 20px;
+    color: #ffffff; /* لون أبيض للسهم */
+    cursor: pointer;
+}
+
+.username-top {
+    font-weight: bold;
+    font-size: 1.1em; /* Using em for scalability */
+    color: #ffffff; /* لون أبيض لاسم المستخدم */
+    margin-right: 5px; /* Adjust margin for RTL */
+}
+
+.dropdown-arrow {
+    font-size: 0.8em;
+    color: #ffffff; /* لون أبيض للسهم */
+    cursor: pointer;
+}
+
+.header-icon {
+    font-size: 22px;
+    color: #ffffff; /* لون أبيض للأيقونات */
+    margin-right: 15px;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+}
+.header-icon:hover {
+    color: #b3b3b3; /* لون فاتح عند المرور */
+}
+.header-icon:last-child {
+    margin-right: 0;
+}
+
+
+/* Main Profile Content Styling */
+/* ------------------------------------------- */
+.instagram-profile {
+    width: 100%;
+    flex-grow: 1; /* Allow main content to take available space */
+    padding-top: 20px;
+    background-color: #000000; /* خلفية سوداء للمحتوى الرئيسي */
+}
+
+/* Profile Info Section */
+.profile-info {
+    margin-bottom: 30px;
+    background-color: #1a1a1a; /* خلفية داكنة للقسم */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profile-pic-container {
+    flex-shrink: 0;
+    width: 100px; /* Base size */
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-left: 30px; /* Adjust margin for RTL */
+    border: 3px solid #666666; /* حدود داكنة للصورة */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 0 2px #333; /* ظل داخلي */
+}
+
+.profile-picture {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-stats {
+    display: flex;
+    flex-grow: 1;
+    justify-content: space-around;
+    text-align: center;
+    color: #f0f0f0; /* لون أبيض فاتح للإحصائيات */
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-number {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #ffffff; /* لون أبيض لرقم الإحصائية */
+}
+
+.stat-label {
+    font-size: 0.9em;
+    color: #b3b3b3; /* لون رمادي فاتح للتسمية */
+}
+
+.profile-bio {
+    margin-bottom: 20px;
+    color: #f0f0f0; /* لون أبيض فاتح للنص */
+}
+
+.store-name {
+    font-weight: bold;
+    color: #ffffff; /* لون أبيض لاسم المتجر */
+    margin-bottom: 5px;
+}
+
+.description {
+    color: #dcdcdc; /* لون رمادي فاتح جداً للوصف */
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.read-more-toggle {
+    color: #4dc4ff; /* لون أزرق فاتح للمزيد */
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.full-description.hidden {
+    display: none;
+}
+
+.website-link {
+    color: #4dc4ff; /* لون أزرق فاتح لرابط الموقع */
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    margin-top: 5px;
+}
+
+.website-link:hover {
+    text-decoration: underline;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 8px; /* Gap between buttons */
+    margin-bottom: 30px;
+    flex-wrap: wrap; /* Allow buttons to wrap on smaller screens */
+}
+
+.action-button {
+    flex-grow: 1; /* Allow buttons to grow and fill space */
+    padding: 8px 15px;
+    border: 1px solid #363636; /* حدود داكنة */
+    border-radius: 5px;
+    background-color: #262626; /* خلفية زر داكنة */
+    color: #f0f0f0; /* نص زر فاتح */
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    white-space: nowrap; /* Prevent text wrapping inside buttons */
+}
+
+.action-button.primary {
+    background-color: #0095f6; /* لون أزرق للانستجرام */
+    color: #ffffff;
+    border-color: #0095f6;
+}
+
+.action-button:hover:not(.primary) {
+    background-color: #363636; /* لون أغمق عند المرور */
+    border-color: #4a4a4a;
+}
+
+.action-button.primary:hover {
+    background-color: #007bb5; /* أزرق أغمق عند المرور */
+    border-color: #007bb5;
+}
+
+.action-button i {
+    font-size: 14px;
+}
+
+/* Suggested Content (Now like Instagram Highlights/Stories) */
+.suggested-content {
+    margin-top: -10px; /* ******* تقليل المسافة العلوية ليكون أقرب للمعلومات ******* */
+    margin-bottom: 30px; /* مسافة بعد هذا القسم */
+    padding-top: 10px; /* بادينغ علوي داخلي */
+    padding-bottom: 10px; /* بادينغ سفلي داخلي */
+    background-color: #000000; /* خلفية شفافة أو سوداء لتندمج مع الخلفية الأساسية */
+    /* border-top: 1px solid #363636; // يمكن إزالتها إذا لم تكن هناك حاجة لخط فاصل علوي */
+    /* border-bottom: 1px solid #363636; // يمكن إزالتها */
+    border-radius: 0; /* لا نحتاج حواف مستديرة لهذا القسم */
+    box-shadow: none; /* إزالة الظل */
+}
+
+.suggested-content h3 {
+    text-align: right; /* محاذاة لليمين كما في انستجرام */
+    color: #b3b3b3; /* لون رمادي فاتح للعنوان "أفخم الحقائب الجلدية" */
+    font-size: 0.9em; /* حجم خط أصغر */
+    font-weight: normal; /* وزن خط عادي */
+    margin-bottom: 15px; /* مسافة تحت العنوان */
+    padding: 0 20px; /* ليتوافق مع بادينغ الكونتينر */
+}
+
+.suggested-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px; /* زيادة الفجوة بين العناصر لتكون أوسع قليلاً */
+    padding: 0 20px; /* بادينغ على الجانبين للسماح بالتمرير الأنيق */
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+        display: none;
+    }
+    justify-content: flex-start; /* تبدأ العناصر من اليمين (في RTL) */
+    align-items: center; /* لوسطنة العناصر عمودياً في حال اختلاف أطوالها قليلاً */
+}
+
+.suggested-item {
+    width: 80px; /* *********** حجم أصغر وأكثر تناسبًا لـ "Highlights" *********** */
+    flex-shrink: 0;
+    /* Removed background-color, border, box-shadow for a cleaner look */
+    background-color: transparent; /* خلفية شفافة */
+    border: none; /* إزالة الحدود */
+    box-shadow: none; /* إزالة الظل */
+    padding: 0; /* إزالة البادينغ الداخلي */
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+    display: flex; /* لترتيب الصورة والنص عمودياً */
+    flex-direction: column;
+    align-items: center;
+}
+
+.suggested-item:hover {
+    transform: scale(1.05); /* تكبير خفيف بدلاً من الرفع */
+    box-shadow: none; /* لا يوجد ظل عند المرور */
+}
+
+.suggested-item img {
+    width: 70px; /* حجم أصغر قليلاً من الـ container */
+    height: 70px; /* حجم أصغر قليلاً */
+    object-fit: cover;
+    border-radius: 50%; /* لجعل الصورة دائرية */
+    margin-bottom: 8px; /* مسافة بين الصورة والنص */
+    border: 2px solid #555555; /* حدود دائرية للصورة */
+    padding: 2px; /* لإعطاء تأثير الحدود مثل انستجرام */
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888, #9714ab); /* حدود ملونة مثل انستجرام */
+    box-sizing: border-box; /* لضمان أن البادينغ والحدود لا تزيد الحجم الكلي */
+}
+
+.suggested-item p {
+    font-size: 0.75em; /* نص أصغر لأسماء الـ highlights */
+    font-weight: normal; /* وزن خط عادي */
+    color: #ffffff; /* لون أبيض للنص */
+    margin: 0; /* إزالة أي هوامش افتراضية */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%; /* لضمان عدم تجاوز النص */
+}
+
+/* Remove suggested-product-button as it's not applicable here */
+.suggested-product-button {
+    display: none; /* إخفاء الزر تمامًا من هذا القسم */
+}
+
+
+/* Profile Tabs Section */
+/* ------------------------------------------- */
+.profile-tabs {
+    border-top: 1px solid #363636; /* فاصل داكن */
+    margin-top: 30px;
+    background-color: #000000; /* خلفية داكنة للقسم */
+}
+
+.tab-buttons {
+    display: flex;
+    justify-content: space-around;
+    background-color: #1a1a1a; /* خلفية داكنة للأزرار */
+    border-bottom: 1px solid #363636;
+}
+
+.tab-btn {
+    flex-grow: 1;
+    padding: 15px 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #b3b3b3; /* لون رمادي فاتح للنص */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: color 0.2s ease;
+    border-bottom: 2px solid transparent; /* للمؤشر النشط */
+}
+
+.tab-btn i {
+    font-size: 1.2em;
+    color: #b3b3b3; /* لون رمادي للأيقونة */
+}
+
+.tab-btn.active {
+    color: #ffffff; /* لون أبيض للنص النشط */
+    border-bottom-color: #ffffff; /* مؤشر أبيض للتبويب النشط */
+}
+
+.tab-btn.active i {
+    color: #ffffff;
+}
+
+.tab-btn:hover:not(.active) {
+    color: #dcdcdc; /* لون أفتح عند المرور */
+}
+
+.tab-content {
+    display: none;
+    padding: 20px 0;
+    background-color: #000000; /* خلفية سوداء لمحتوى التبويب */
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Posts Grid (Images) */
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns, equal width */
+    gap: 5px; /* Smaller gap for posts grid */
+}
+
+.post-item {
+    position: relative; /* مهم لخدعة المربع */
+    width: 100%;
+    padding-bottom: 100%; /* يخلق نسبة عرض إلى ارتفاع 1:1 (مربع) */
+    overflow: hidden;
+    cursor: pointer;
+    background-color: #363636; /* Background for empty/loading posts */
+}
+
+.post-item img {
+    position: absolute; /* مهم لجعل الصورة تملأ المربع */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* لضمان تغطية الصورة للمربع دون تشويه */
+    transition: transform 0.3s ease;
+}
+
+.post-item .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Dark overlay */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: #fff;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.post-item:hover img {
+    transform: scale(1.05); /* Slight zoom on hover */
+}
+
+.post-item:hover .overlay {
+    opacity: 1;
+}
+
+.overlay-stat {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 1.1em;
+}
+
+.overlay-stat i {
+    font-size: 1.2em;
+}
+
+
+/* Video Gallery Styling (for Reels tab) */
+/* ------------------------------------------- */
+.video-gallery {
+    display: grid; /* تغيير إلى Grid بدلاً من Flexbox هنا */
+    grid-template-columns: repeat(3, 1fr); /* 3 أعمدة متساوية العرض */
+    gap: 5px; /* نفس فجوة الـ posts-grid */
+    padding: 10px 0;
+    box-sizing: border-box;
+}
+
+.video-item {
+    position: relative; /* مهم لخدعة المربع */
+    width: 100%;
+    padding-bottom: 100%; /* يخلق نسبة عرض إلى ارتفاع 1:1 (مربع) */
+    overflow: hidden;
+    cursor: pointer;
+    background-color: #1a1a1a; /* Dark background for video card */
+    border-radius: 4px; /* زوايا مربعة أكثر للمنشورات */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); /* ظل ناعم */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.video-item:hover {
+    transform: translateY(-2px); /* رفع خفيف عند المرور */
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.4); /* ظل أكبر عند المرور */
+}
+
+.video-item video {
+    position: absolute; /* مهم لجعل الفيديو يملأ المربع */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* لضمان تغطية الفيديو للمربع دون تشويه */
+    display: block;
+}
+
+
+/* No Content Message */
+.no-content {
+    text-align: center;
+    color: #b3b3b3;
+    padding: 50px 0;
+    font-size: 1.1em;
+}
+
+
+/* Modal Styling (for enlarged posts) */
+/* ------------------------------------------- */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.9); /* Very dark modal background */
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    position: relative;
+    max-width: 800px;
+    width: 90%;
+    border: 1px solid #363636;
+}
+
+.close-button {
+    color: #ffffff;
+    float: left;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    left: 15px;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: #b3b3b3;
+    text-decoration: none;
+}
+
+.modal-body img,
+.modal-body video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+
+/* Footer Styling */
+/* ------------------------------------------- */
+.instagram-footer {
+    background-color: #1a1a1a;
+    border-top: 1px solid #363636;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.4);
+}
+
+.instagram-footer .container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footer-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #b3b3b3;
+    font-size: 24px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-icon:hover {
+    color: #ffffff;
+}
+
+.footer-icon.active {
+    color: #ffffff;
+}
+
+.footer-icon img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #b3b3b3;
+}
+
+.footer-icon.active img {
+    border-color: #ffffff;
+}
+
+
+/* ------------------------------------------- */
+/* Media Queries for ALL Screen Sizes (Responsiveness) */
+/* ------------------------------------------- */
+
+/* Large Screens (Desktops/Laptops - 1024px to 1199px) */
+@media (max-width: 1023px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .profile-pic-container {
+        width: 90px;
+        height: 90px;
+    }
+
+    .stat-number {
+        font-size: 1em;
+    }
+    .stat-label {
+        font-size: 0.85em;
+    }
+
+    /* Change posts and videos to 2 per row on tablets */
+    .posts-grid,
+    .video-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* suggested-item adjustments for larger tablets */
+    .suggested-item {
+        width: 75px; /* قليلاً أصغر للسماح بالمزيد من العناصر في شاشات التابلت */
+    }
+    .suggested-item img {
+        width: 65px;
+        height: 65px;
+    }
+}
+
+/* Medium Screens (Large Phones/Small Tablets - 768px to 1023px) */
+@media (max-width: 767px) {
+    .instagram-header {
+        padding: 10px 0;
+    }
+
+    .header-left .dropdown-arrow,
+    .header-right .header-icon {
+        font-size: 18px;
+    }
+
+    .username-top {
+        font-size: 1em;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-pic-container {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto 15px;
+    }
+
+    .profile-stats {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .profile-actions {
+        justify-content: center;
+        gap: 6px;
+    }
+    .action-button {
+        padding: 7px 12px;
+        font-size: 0.9em;
+        flex-basis: auto;
+        width: calc(50% - 6px); /* Two buttons per row (approx) */
+    }
+
+    /* Posts and videos grid to 1 column on phones */
+    .posts-grid,
+    .video-gallery {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 10px; /* Adjust gap for single column */
+    }
+    
+    .tab-btn {
+        font-size: 0.8em;
+        padding: 10px 0;
+    }
+
+    .tab-btn i {
+        font-size: 1em;
+    }
+
+    /* suggested-item adjustments for phones */
+    .suggested-item {
+        width: 70px; /* حجم أصغر للهواتف الصغيرة */
+    }
+    .suggested-item img {
+        width: 60px;
+        height: 60px;
+    }
+    .suggested-item p {
+        font-size: 0.7em;
+    }
+}
+
+/* Small Screens (Very Small Phones - 480px and below) */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 10px;
+    }
+
+    .header-left, .header-right {
+        gap: 10px;
+    }
+    .header-icon {
+        margin-right: 10px;
+    }
+
+    .profile-info {
+        padding: 15px;
+    }
+
+    .profile-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+    }
+    .action-button {
+        width: 100%;
+    }
+
+    /* Posts and videos grid to 1 column for very small screens */
+    .posts-grid,
+    .video-gallery {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 10px;
+    }
+    .post-item {
+        padding-bottom: 95%; /* Slightly less square aspect ratio if needed to fit more on screen */
+    }
+
+    .footer-icon {
+        font-size: 20px;
+    }
+    .footer-icon img {
+        width: 25px;
+        height: 25px;
+        border: 1px solid #b3b3b3;
+    }
+}

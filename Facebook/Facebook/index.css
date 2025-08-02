@@ -1,0 +1,143 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    direction: rtl;
+
+}
+
+body {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(246, 248, 248);
+
+}
+@media only screen and (min-width:480px) and (max-width:576px){
+     body{
+        width: 90%;
+     }
+     main{
+        width: 80%;
+     }
+}
+
+header {
+    width: 50%;
+    background-color: rgb(251, 252, 252);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 40px;
+
+}
+
+img {
+    width: 400px;
+}
+
+main {
+    width: 40%;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+form{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    }
+input{
+    width: 100%;
+     height: 30px;
+     direction: rtl;
+     margin: 5px;
+     padding: 10px;
+     font-size: 20px;
+    border-radius: 5px;
+    outline: none;    
+    border: rgba(151, 151, 151, 0.623) 1px solid;
+
+}
+
+
+.sign-in{
+    border: none;
+    text-decoration: none;
+    color: white;
+    background-color: blue;
+    width: 100%;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 25px;
+    text-align: center;
+    margin: 5px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sign-in:hover{
+    cursor: pointer;
+}
+
+.forget-passward{
+    text-decoration: none;
+    color: rgb(22, 22, 253);
+    font-size: 15px;
+    margin: 10px;
+
+}
+.forget-passward:hover{
+    text-decoration: underline;
+}
+.line{
+    color: rgb(145, 144, 144);
+    width: 100%;
+    height: 2px;
+
+}
+.new-account{
+       text-decoration: none;
+    color: white;
+    background-color: rgb(49, 199, 19);
+    width: 30%;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 25px;
+    text-align: center;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+div{
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.new-page{
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+    margin: 5px;
+}
+.new-page:hover{
+    text-decoration: underline;
+}
+@media only screen and (min-width:480px) and (max-width:576px){
+     body{
+        width: 90%;
+        font-size: 15px;
+     }
+}

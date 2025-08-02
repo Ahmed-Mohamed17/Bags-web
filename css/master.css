@@ -1,0 +1,433 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    
+}
+
+/* first-header  */
+
+header {
+    width: 100%;
+    position: sticky;
+    z-index: 22;
+    top: 0px;
+    background-color: white;
+}
+
+header  .container {
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* background-color: #0000005b; */
+    margin: 0 auto;
+    padding: 20px;  
+}
+
+header  .container div:first-child  a {
+    color: black;
+    text-decoration: none;
+    margin: 5px 15px;
+    padding: 5px;
+    transition: all .2s ease;
+}
+
+header  .container div:first-child  a:hover {
+    /* background-color: rgba(14, 13, 11, 0.351); */
+    color: #fbba00;;
+  
+}
+
+header  .container div:first-child  a:hover i {
+      transform: scale(1.7);
+}
+
+header  .container div:nth-child(2)  {
+    /* background-color: #fbba00; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0%;
+}
+
+header  .container div:nth-child(2) h1{
+    text-transform: uppercase;
+    word-spacing: 13px;
+    line-height: .7;
+}
+
+header  .container div:nth-child(2) p::before {
+    content: "-";
+}
+
+header  .container div:nth-child(2) p::after {
+    content: "-";
+}
+
+header  .container div:nth-child(2) p::before,
+header  .container div:nth-child(2) p::after {
+    color: #fbba00;
+}
+
+header  .container div:last-child {
+    display: flex;
+    direction: rtl;
+    justify-content: space-between;
+}
+
+header  .container div:last-child a {
+    text-decoration: none;
+    color: black;
+    margin: 4px 10px;
+    padding: 3px;
+      transition: all .2s ease;
+}
+
+header  .container div:last-child a:hover {
+    border-bottom: solid 2px #fbba00 ;
+    transform: scale(1.4);
+    background-color: #0000000a;
+}
+
+/* end of header  */
+/*first of  section-1 */
+.section-1 {
+    background-image: url(../images/1.jpg);
+    height: 800px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;   
+}
+
+.section-1 .container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: aqua; */
+    height: 100%;
+     top: 70%;
+}
+
+.section-1 .container div {
+       color: rgb(0, 0, 0);
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       flex-direction: column;
+}
+
+.section-1 .container div h1{
+     text-transform: uppercase;
+       font-weight: 200;
+       font-size: 100px;
+       word-spacing: 2px;
+       /* background-color: #fbba00; */
+}
+
+.section-1 .container div  h1 + p {
+    margin-top: 5px;
+    font-size: 35px;
+    /* background-color: #fbba00; */
+
+}
+
+.section-1 .container div  h1 + p + p {
+    margin-top: 50px;
+    color: black;
+    background-color: rgba(255, 255, 255, 0.895);
+    font-size: 30px;
+    padding: 5px 5px ;
+    width: 250px;
+    text-align: center;
+    border: solid 2px #fbba00;
+    transition: all .2s ease;
+}
+
+.section-1 .container div  h1 + p + p:hover {
+    border: none;
+    background-color: #fbba00;
+}
+
+.section-1 .container div  h1  + p + p a {
+    text-decoration: none;
+    color: black;
+}
+
+/* end of section-1  */
+/* start of section-2 */
+
+.section-2 {
+    width: 100%;
+}
+.section-2 .container {
+    width: 80%;
+    margin: 15px auto;
+}
+
+.section-2 .container h1 {
+    text-align: center;
+    padding: 15px 15px 0 15px ;
+    font-size: 40px;
+
+}
+
+.section-2 .container h1 + p {
+    width: 80px ;
+    height: 2px;
+    background-color: #fbba00;
+    margin: 4px auto;
+    line-height: 1;
+}
+.section-2 .container > div {
+    display: flex;
+    flex-direction: row;
+    direction: rtl;
+    
+}
+
+.section-2 .container > div > div:first-child {
+    width: 15%;
+    /* background-color: #00000049; */
+    position: sticky;
+    top: 70px;
+    height: fit-content;
+    padding: 10px;
+
+}
+    
+.section-2 .container > div > div:first-child h3 {
+    margin: 20px auto ;
+    text-align: center;
+    font-size: 26px;
+    padding: 8px;
+}
+
+.section-2 .container > div > div:first-child ul {
+    display: flex;
+
+    flex-direction: column;
+    list-style: none;
+}
+
+.section-2 .container > div > div:first-child ul li {
+    width: 5;
+    height: 40px;
+    margin: 10px;
+    background-color: rgba(0, 0, 0, 0.074);
+    display: flex;align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius:15px 15px ;
+    transition: all .2s ease;
+}
+
+.section-2 .container > div > div:first-child ul li:hover {
+    background-color: #fbba00;
+}
+
+.section-2 .container > div > div:first-child ul li:hover a {
+    transform: scale(1.5);
+   
+}
+
+.section-2 .container > div > div:first-child ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+.section-2 .container > div > div:last-child {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-2 .container > div > div:last-child  > div {
+    width: calc(100%/3 - 4%) ;
+    margin:15px ;
+    box-sizing: border-box;
+    background-color: rgba(0, 0, 0, 0.115); 
+    border-radius: 5% 5%;
+    position: relative;
+    height: 750px;
+    gap: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    padding: 15px;
+    overflow: hidden;
+}
+
+.section-2 .container > div > div:last-child  > div img {
+    width: 100%;
+    filter: brightness(.9);
+    border-radius: 5% 5%;
+    height: 60%;
+    transition: all .4s ease;
+}
+
+.section-2 .container > div > div:last-child  > div img:hover {
+        transform: scale(1.2) rotate(20deg);
+}
+
+.section-2 .container > div > div:last-child  > div p {
+    z-index: 2;
+}
+
+.section-2 .container > div > div:last-child  > div h3 {
+    z-index: 2;
+}
+.section-2 .container > div > div:last-child  > div p span  {
+    display: block;
+    text-decoration: line-through;
+    color: #b00e26f3;
+}
+
+.section-2 .container > div > div:last-child  > div p i {
+    color: #fbba00;
+}
+
+.section-2 .container > div > div:last-child  > div a {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.section-2 .container > div > div:last-child  > div a button {
+    width: 80%;
+    margin: 20px auto  ;
+    border: none;
+    padding: 10px;
+    background-color: #00000046;
+    border-radius: 5% 5% ;
+    font-size: 20px;
+    transition: all .4s ease;
+}
+
+.section-2 .container > div > div:last-child  > div a button:hover {
+    background-color: #fbba00;
+}
+
+/* end of  section-2 */
+/* start of footer  */
+
+footer {
+    width: 100%;
+}
+
+footer .container {
+    width: 80%;
+    direction: rtl;
+    margin: 30px auto;
+}
+
+footer .container div:first-child {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+
+}
+
+footer .container div:first-child div {
+    width: 22%;
+    margin: 1.5%;
+    padding: 1.5%;
+}
+
+footer .container div:first-child div:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 25px;
+}
+
+footer .container div:first-child  div:first-child  h2 {
+    text-align: center;
+    margin: 5px;
+    padding: 10px;
+}
+
+footer .container div:first-child  div:first-child  a {
+    text-decoration: none;
+    color: #fbba00;
+    font-size: small;
+    text-align: center;
+    padding: 5px;
+}
+
+footer .container div:first-child div:first-child  a:hover {
+    color: black;
+    background-color: #fbba00;
+}
+
+footer .container div:first-child div {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 25px;
+}
+
+footer .container div:first-child div h2 {
+    text-align: center;
+}
+
+footer .container div:first-child div a {
+    text-decoration: none;
+    color: black;
+    padding: 10px 20px;
+}
+
+footer .container div:first-child div a:hover {
+    color: #fbba00;
+    background-color: rgba(0, 0, 0, 0.132);
+}
+
+footer .container div:last-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer .container div:last-child  div {
+    width: 50%;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+} 
+
+footer .container div:last-child  div a {
+    color: black;
+    width: 55px;
+    height: 55px;
+    border: solid 2px #fbba00;
+    border-radius: 50% 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all .2s linear;
+}
+footer .container div:last-child  div a:hover {
+    border-color: black;
+}
+footer .container div:last-child  div a i {
+    text-align: center;
+}
+
+footer .container div:last-child p {
+    direction: ltr;
+}
+
+/* end of footer  */
+
+
+
